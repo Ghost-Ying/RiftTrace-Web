@@ -1,0 +1,14 @@
+# 安装包只作为本仓库 Release 资产上传，不进入 git 历史。
+# GitHub 普通仓库单文件上限 100 MB，安装包约 108 MB，直接提交会被拒绝。
+*.exe
+*.msi
+
+dist/
+node_modules/
+
+# 编辑器/会话附件，不入库
+.trae/
+
+.DS_Store
+Thumbs.db
+desktop.ini

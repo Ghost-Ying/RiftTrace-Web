@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="color-scheme" content="light dark" />
+<title>我要验牌 · 英雄联盟战绩分析与对局复盘工具</title>
+<meta name="description" content="我要验牌（RiftTrace）是一款给英雄联盟玩家用的战绩分析与复盘工具：查看玩家档案、历史战绩、单局评分与实时阵容，看清每一局的表现。" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="我要验牌 · 英雄联盟战绩分析与对局复盘工具" />
+<meta property="og:description" content="查战绩、看评价、复盘每一局。玩家档案、历史战绩、单局评分与实时阵容，一页看清楚。" />
+<meta property="og:url" content="https://rifttrace.tuumest.cn/" />
+<meta name="theme-color" content="#f7f5f1" media="(prefers-color-scheme: light)" />
+<meta name="theme-color" content="#1b1c1f" media="(prefers-color-scheme: dark)" />
+<link rel="stylesheet" href="assets/css/site.css" />
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="./">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32" width="32" height="32" fill="none">
+          <rect x="2" y="2" width="28" height="28" rx="9" stroke="currentColor" stroke-width="2" />
+          <path d="M9 23 23 9" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+          <circle cx="11" cy="11" r="2.4" fill="currentColor" />
+          <circle cx="21" cy="21" r="2.4" stroke="currentColor" stroke-width="1.6" />
+        </svg>
+      </span>
+      <span class="brand-text">
+        <strong>我要验牌</strong>
+        <em>RiftTrace</em>
+      </span>
+    </a>
+    <nav class="site-nav" aria-label="主导航">
+      <a href="#features">功能</a>
+      <a href="#shots">界面</a>
+      <a href="#download">下载</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <div class="hero-copy">
+        <p class="eyebrow">英雄联盟 · Windows 电脑版</p>
+        <h1>我要验牌</h1>
+        <p class="lead">查战绩、看评价、复盘每一局。把一局里的胜负、数据和细节摊开来看，知道自己哪里打得好、哪里还能改。</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#download">下载 Windows 版</a>
+          <a class="btn btn-ghost" href="#features">看看功能</a>
+        </div>
+        <p class="hero-note">
+          <span class="js-version">v1.1.0</span> ·
+          约 <span class="js-size">108 MB</span> ·
+          首次使用需激活码
+        </p>
+      </div>
+      <figure class="hero-shot shot">
+        <div class="shot-frame">
+          <img src="screenshots/placeholder.svg" alt="玩家档案界面截图占位" width="1600" height="1000" />
+        </div>
+        <figcaption>玩家档案：名字、等级、段位和基本数据</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" id="features">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">核心功能</p>
+        <h2>从查战绩到做复盘，一次走完</h2>
+        <p class="section-sub">七项主要功能，围绕同一件事：让你看清一局对局里发生了什么。能看到的内容如实呈现，看不到的地方不编。</p>
+      </div>
+
+      <div class="feature-grid">
+        <article class="feature">
+          <span class="feature-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="8.5" r="3.6" />
+              <path d="M4.8 20c1.3-3.6 3.9-5.4 7.2-5.4S17.9 16.4 19.2 20" />
+            </svg>
+          </span>
+          <h3>玩家档案</h3>
+          <p>打开软件就能看到自己的名字、等级、头像和当前段位。想看别人也行，搜一下就能打开对方的档案。</p>
+        </article>
+
+        <article class="feature">
+          <span class="feature-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M4 6h16M4 12h16M4 18h10" />
+            </svg>
+          </span>
+          <h3>历史战绩</h3>
+          <p>一页 15 场，胜负、模式、时长、用的英雄、KDA、伤害占比、经济、补刀、视野和装备都列出来，往下翻可以看更早的对局。</p>
+        </article>
+
+        <article class="feature">
+          <span class="feature-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M4 19V9M10 19V5M16 19v-7M22 19h-2" />
+            </svg>
+          </span>
+          <h3>水平评价与标签</h3>
+          <p>根据最近 20 场单双排的表现给出等级和标签，并用一句话说明理由，看队友什么水平时一目了然。</p>
+        </article>
+
+        <article class="feature">
+          <span class="feature-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 3.5 14.9 9l6.1.9-4.4 4.3 1 6.1L12 17.4 6.4 20.3l1-6.1L3 9.9 9.1 9z" />
+            </svg>
+          </span>
+          <h3>单局评分</h3>
+          <p>每一局单独打分，评出这一场里表现最突出的人，并说清这个评价是怎么来的，复盘时能对着看。</p>
+        </article>
+
+        <article class="feature">
+          <span class="feature-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M3 12h4l2.5 6 4-12 2.5 6h5" />
+            </svg>
+          </span>
+          <h3>实时对局</h3>
+          <p>选人和开局的时候就能看到双方阵容：谁在什么位置、拿了什么英雄，顺手点开就能看这个人的战绩。</p>
+        </article>
+
+        <article class="feature">
+          <span class="feature-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M20 12a8 8 0 1 0-2.6 5.9" />
+              <path d="M20 5v5h-5" />
+            </svg>
+          </span>
+          <h3>断网也能翻记录</h3>
+          <p>网络不好或者游戏关掉之后，之前看过的战绩和评分还能翻出来，界面上会注明这份数据是什么时候的。</p>
+        </article>
+
+        <article class="feature">
+          <span class="feature-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M4 5.5h11l5 5V19a1.5 1.5 0 0 1-1.5 1.5h-14A1.5 1.5 0 0 1 3 19V7a1.5 1.5 0 0 1 1-1.5z" />
+              <path d="M7 11h8M7 15h5" />
+            </svg>
+          </span>
+          <h3>收藏与复盘笔记</h3>
+          <p>把关心的人放进收藏栏，点一下就能看。复盘时随手记下问题，可以按位置归类、筛选和搜索，也能导出成文档。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="shots">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">界面预览</p>
+        <h2>真实界面，不做效果图</h2>
+        <p class="section-sub">截图来自软件运行时的实际界面，涉及其他玩家的昵称已经做了遮挡。</p>
+      </div>
+
+      <figure class="shot shot-featured">
+        <div class="shot-frame">
+          <img src="screenshots/placeholder.svg" alt="综合表现分析界面截图占位" width="1600" height="1000" loading="lazy" />
+        </div>
+        <figcaption>综合表现：一段时间的趋势和各项指标</figcaption>
+      </figure>
+
+      <div class="shot-grid">
+        <figure class="shot">
+          <div class="shot-frame">
+            <img src="screenshots/placeholder.svg" alt="玩家档案界面截图占位" width="1600" height="1000" loading="lazy" />
+          </div>
+          <figcaption>玩家档案</figcaption>
+        </figure>
+        <figure class="shot">
+          <div class="shot-frame">
+            <img src="screenshots/placeholder.svg" alt="历史战绩列表界面截图占位" width="1600" height="1000" loading="lazy" />
+          </div>
+          <figcaption>历史战绩</figcaption>
+        </figure>
+        <figure class="shot">
+          <div class="shot-frame">
+            <img src="screenshots/placeholder.svg" alt="单场对局评分界面截图占位" width="1600" height="1000" loading="lazy" />
+          </div>
+          <figcaption>单局评分</figcaption>
+        </figure>
+        <figure class="shot">
+          <div class="shot-frame">
+            <img src="screenshots/placeholder.svg" alt="实时对局界面截图占位" width="1600" height="1000" loading="lazy" />
+          </div>
+          <figcaption>实时对局</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="download">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">下载</p>
+        <h2>下载 Windows 版</h2>
+        <p class="section-sub">选好安装包下载，装完打开就能用。</p>
+      </div>
+
+      <div class="download-card">
+        <div class="download-head">
+          <div>
+            <h3>我要验牌 <span class="js-version">v1.1.0</span></h3>
+            <p class="muted">更新于 <span class="js-date">2026-12-13</span> · <span class="js-platform">Windows 10 / 11（x64）</span></p>
+          </div>
+          <div class="download-actions">
+            <a class="btn btn-primary js-download-btn" href="#" aria-disabled="true">下载安装包</a>
+            <a class="btn btn-ghost js-release-link" href="https://github.com/Ghost-Ying/RiftTrace-Web/releases" rel="noopener">更新日志</a>
+          </div>
+        </div>
+
+        <dl class="facts">
+          <div>
+            <dt>安装包</dt>
+            <dd class="js-file">RiftTrace-Setup-1.1.0.exe</dd>
+          </div>
+          <div>
+            <dt>大小</dt>
+            <dd class="js-size">108.1 MB</dd>
+          </div>
+          <div>
+            <dt>适用系统</dt>
+            <dd class="js-platform">Windows 10 / 11（x64）</dd>
+          </div>
+          <div>
+            <dt>激活方式</dt>
+            <dd>邀请制激活码</dd>
+          </div>
+        </dl>
+
+        <div class="sha-row">
+          <span class="sha-label">文件校验码</span>
+          <code class="js-sha">6FE2153D908C034E9509CA427B63B51A820AEC8F9E900FE733C1250AC1FB21DB</code>
+          <button class="copy-btn" type="button" data-copy-sha>复制</button>
+        </div>
+        <p class="download-status">下载后可以核对这串校验码，确认文件有没有下载完整。</p>
+
+        <p class="js-download-status download-status" role="status"></p>
+
+        <p class="activation-note">
+          <strong>首次打开需要激活码。</strong>
+          激活码通过邀请发放，本站不提供在线申请；输入一次即可，之后重开软件不用再输。
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="start">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">快速开始</p>
+        <h2>三步开始使用</h2>
+      </div>
+      <ol class="steps">
+        <li class="step">
+          <span class="step-no">01</span>
+          <h3>下载安装包</h3>
+          <p>点上面的下载按钮，拿到 <code>RiftTrace-Setup-1.1.0.exe</code>。想确认文件完整，可以用上面的校验码核对一下。</p>
+        </li>
+        <li class="step">
+          <span class="step-no">02</span>
+          <h3>双击安装</h3>
+          <p>一路下一步就装好了，不用挑安装路径。如果系统弹出「未知发布者」的提示，选择「仍要运行」即可。</p>
+        </li>
+        <li class="step">
+          <span class="step-no">03</span>
+          <h3>输入激活码</h3>
+          <p>第一次打开会停在激活页，输入邀请方给你的激活码就能进。激活码跟这台电脑绑定，换电脑需要重新激活。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section" id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">常见问题</p>
+        <h2>使用中可能遇到的情况</h2>
+      </div>
+
+      <div class="faq">
+        <details>
+          <summary>第一次打开就要求输入激活码，激活码从哪来？</summary>
+          <p>激活码通过邀请发放，本站不提供公开申请入口。如果你是通过朋友分享知道这个工具的，直接问他要一个；没有激活码时，软件会一直停在激活页。</p>
+        </details>
+        <details>
+          <summary>激活码突然不能用了怎么办？</summary>
+          <p>版本升级时旧激活码可能失效（1.1.0 就调整过一次）。遇到这种情况，请联系给你激活码的人更换，软件本身无法自行恢复。</p>
+        </details>
+        <details>
+          <summary>打开后看不到战绩？</summary>
+          <p>先确认游戏已经登录，再重新打开软件试试。游戏没登录的时候读不到对局记录，登录后稍等一下就会出来。</p>
+        </details>
+        <details>
+          <summary>搜玩家搜不到？</summary>
+          <p>搜索要输入完整的游戏昵称（带 # 后面那串数字）。也可以从收藏栏或者某一局的详情里直接点开某个人的战绩。对方把战绩藏起来的话，这里同样看不到。</p>
+        </details>
+        <details>
+          <summary>没有网络还能用吗？</summary>
+          <p>之前看过的战绩和评分可以继续翻，界面上会注明这份数据是什么时候的。没看过的对局需要联上网络才能获取。</p>
+        </details>
+        <details>
+          <summary>我的数据会被上传吗？</summary>
+          <p>不会。收藏、笔记、看过的战绩都只存在你自己的电脑里，我们这边没有任何服务器接收这些内容。</p>
+        </details>
+        <details>
+          <summary>卸载之后收藏和笔记会丢吗？</summary>
+          <p>不会。卸载只清掉激活信息，收藏和笔记会留着；重新安装后需要再输一次激活码。</p>
+        </details>
+        <details>
+          <summary>怎么反馈问题？</summary>
+          <p>把问题现象、软件版本和系统版本一起告诉给你激活码的邀请人，由他转达给维护者。也可以在 <a href="https://github.com/Ghost-Ying/RiftTrace-Web/issues" rel="noopener">这里</a> 留言，注意别带上账号信息或者没遮挡的截图。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="privacy">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">隐私与声明</p>
+        <h2>你的数据放在哪里</h2>
+        <p class="section-sub">用大白话说清楚，不绕弯子。</p>
+      </div>
+
+      <div class="privacy-grid">
+        <div class="privacy-card">
+          <h3>东西都在你自己的电脑里</h3>
+          <p>收藏、笔记、看过的战绩和评分都保存在你自己的电脑上，不会上传到我们这边。</p>
+        </div>
+        <div class="privacy-card">
+          <h3>激活不需要联网</h3>
+          <p>激活码直接对着软件核对，不上网验证；没有账号系统，也不统计你用了什么功能。</p>
+        </div>
+        <div class="privacy-card">
+          <h3>只看游戏里公开的内容</h3>
+          <p>能看到的都是游戏本身对玩家公开的资料。对方把战绩藏起来，这里也看不到。</p>
+        </div>
+        <div class="privacy-card">
+          <h3>卸载不留垃圾</h3>
+          <p>卸载时只清掉激活信息，收藏和笔记都会保留；想彻底清干净，删掉软件的数据文件夹即可。</p>
+        </div>
+      </div>
+
+      <div class="disclaimer">
+        <h3>第三方软件声明</h3>
+        <p>我要验牌（RiftTrace）是独立开发的第三方工具，与 Riot Games 及腾讯无关，未获得其认可、赞助或授权，不代表其立场。</p>
+        <p>RiftTrace isn't endorsed by Riot Games and doesn't reflect the views or opinions of Riot Games or anyone officially involved in producing or managing Riot Games properties. Riot Games and all associated properties are trademarks or registered trademarks of Riot Games, Inc.</p>
+        <p>界面中出现的游戏内图像、段位徽章等素材，版权归 Riot Games 所有，仅用于展示软件功能。</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div>
+      <p class="footer-brand">我要验牌 <span>RiftTrace</span></p>
+      <p class="muted">英雄联盟战绩分析与对局复盘工具 · Windows 电脑版</p>
+    </div>
+    <nav class="footer-nav" aria-label="页脚导航">
+      <a href="#features">功能</a>
+      <a href="#download">下载</a>
+      <a href="#faq">常见问题</a>
+      <a href="#privacy">隐私与声明</a>
+      <a href="https://github.com/Ghost-Ying/RiftTrace-Web" rel="noopener">网站源码</a>
+    </nav>
+  </div>
+  <div class="wrap footer-legal">
+    <p>本站为产品展示页面，与 Riot Games 及腾讯无隶属关系。</p>
+  </div>
+</footer>
+
+<script src="assets/js/site.js" defer></script>
+</body>
+</html>
