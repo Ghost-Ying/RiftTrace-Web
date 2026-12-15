@@ -15,7 +15,7 @@
     downloadUrl: 'https://github.com/Ghost-Ying/RiftTrace-Web/releases/download/v1.1.0/RiftTrace-Setup-1.1.0.exe',
     releaseUrl: 'https://github.com/Ghost-Ying/RiftTrace-Web/releases/tag/v1.1.0',
     downloadPending: true,
-    downloadPendingNote: '安装包尚未上传到本仓库的 Release，上传后下载按钮会自动生效。'
+    downloadPendingNote: '安装包正在上传，稍后再来看看。'
   };
 
   function formatSize(bytes) {

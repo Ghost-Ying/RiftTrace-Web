@@ -51,6 +51,7 @@ npx --yes serve . -l 8080
 | `downloadUrl` | 指向本仓库 Release 资产的直链 |
 | `releaseUrl` | Release 页面地址，「更新日志」按钮指向这里 |
 | `downloadPending` | `true` 时下载按钮显示为「下载入口待开放」，用于安装包尚未上传的阶段 |
+| `downloadPendingNote` | 待开放时显示在按钮下方的提示语，**面向访客**，不要写成给维护者看的说明 |
 
 ### 发布新版本的步骤
 
